@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petir Rusa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+
+    <div class="left-header">
+        <img src="logopetirrusa.png" class="logo" alt="Logo">
+
+        <div class="brand">
+            <div class="name">Petir Rusa</div>
+            <div class="catch">Cepat Selalu</div>
+        </div>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="SEARCH">
+    </div>
+
+    <div class="profile-section">
+        <span>View Profile</span>
+        <div class="profile-circle"></div>
+    </div>
+
+</div>
+
+<!-- PRODUCT LIST -->
+<div class="products">
+
+    <div class="product-card">
+        <img src="laptop.png" alt="Laptop">
+        <div class="title">Laptop</div>
+        <div class="text">Rp 4.299.000</div>
+        <button onclick="openPopup()">Pesan</button>
+    </div>
+
+    <div class="product-card">
+        <img src="wajan.png" alt="Set Wajan">
+        <div class="title">Set Wajan</div>
+        <div class="text">Rp 115.000</div>
+        <button onclick="openPopup()">Pesan</button>
+    </div>
+
+    <div class="product-card">
+        <img src="kursi.png" alt="Kursi Lipat">
+        <div class="title">Kursi Lipat</div>
+        <div class="text">Rp 47.500</div>
+        <button onclick="openPopup()">Pesan</button>
+    </div>
+
+    <div class="product-card">
+        <img src="kabel.png" alt="Charger">
+        <div class="title">Charger</div>
+        <div class="text">Rp 50.000</div>
+        <button onclick="openPopup()">Pesan</button>
+    </div>
+
+</div>
+
+<!-- POPUP ORDER FORM -->
+<div class="overlay" id="overlay">
+
+    <div class="popup" id="popupForm">
+        <h2>Form Pemesanan</h2>
+
+        <input type="text" id="lokasi" placeholder="Lokasi" required>
+        <input type="text" id="hp" placeholder="Nomor HP" required>
+        <input type="email" id="email" placeholder="Email" required>
+
+        <button onclick="submitForm()">Pesan</button>
+    </div>
+
+    <div class="success" id="successMsg">
+        <div class="checkmark">✔</div>
+        barang anda sedang dipesan!
+    </div>
+
+</div>
+
+<!-- LOAD JS -->
+<script src="javascriptpetir.js"></script>
+
+</body>
+</html>
